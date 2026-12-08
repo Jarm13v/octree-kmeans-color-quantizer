@@ -60,8 +60,8 @@ color-quantization-compression/
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com](https://github.com/Jarm13v/octree-kmeans-color-quantizer.git)
-   cd color-quantization-compression
+   git clone https://github.com/Jarm13v/octree-kmeans-color-quantizer.git
+   cd octree-kmeans-color-quantizer
    ```
 
 2. **Crear y activar el entorno virtual:**
