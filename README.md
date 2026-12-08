@@ -60,7 +60,7 @@ color-quantization-compression/
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com
+   git clone [https://github.com](https://github.com/Jarm13v/octree-kmeans-color-quantizer.git)
    cd color-quantization-compression
    ```
 
